@@ -3,6 +3,7 @@
   "appId": "1:901056843524:web:7ecd2db95fae298c4b4a51",
   "apiKey": "AIzaSyBvharPY5jfIUr77uB_WbGlqZWWGUYslwY",
   "authDomain": "composite-mystery-bn56p.firebaseapp.com",
+  "firestoreDatabaseId": "ai-studio-6c732a38-7e0e-4936-baa1-9329aa2340af",
   "storageBucket": "composite-mystery-bn56p.firebasestorage.app",
   "messagingSenderId": "901056843524",
   "measurementId": "",
