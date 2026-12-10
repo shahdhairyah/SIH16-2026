@@ -1,0 +1,6 @@
+{
+  "name": "BHU-NEXA — National Land Acquisition & Management System",
+  "description": "Real-Time National Land Acquisition & Management System (SIH26016) with GIS spatial monitoring, 14-stage digital workflows, compensation ledgers, R&R tracking, Citizen portal, offline Field PWA, and NEXA Intelligence.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

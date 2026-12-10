@@ -1,0 +1,1616 @@
+# BHU-NEXA — National Land Acquisition & Management System
+
+## 1. Master development instruction
+
+Act as a senior full-stack software architect, government digital transformation consultant, GIS engineer, PostgreSQL database architect, cybersecurity specialist, AI engineer and world-class UI/UX designer.
+
+Build a complete, enterprise-grade, AI-powered, responsive and database-connected web application named **BHU-NEXA**.
+
+**Project details:**
+
+- Project Name: BHU-NEXA
+- Competition: Smart India Hackathon 2026
+- Problem Statement ID: SIH26016
+- Problem Statement: Real-Time National Land Acquisition & Management System for End-to-End Digital Monitoring and Decision Support
+- Domain: GovTech, AI, GIS and Data Analytics
+- Country: India
+- Tagline: Connecting Land, Governance and Progress.
+
+Build an actual full-stack application, not just a landing page, static dashboard, conceptual prototype or collection of frontend components.
+
+Provide complete freedom for creativity, visual design, advanced features, software architecture and user experience, provided the application satisfies the original problem statement.
+
+Every functional module must be connected to Supabase and work with persistent database records.
+
+## 2. Problem understanding
+
+Existing land acquisition systems in India suffer from:
+
+- Fragmented state-specific platforms.
+- Excessive manual documentation.
+- Delayed project approvals.
+- Duplicate land records.
+- Limited transparency.
+- Poor interdepartmental coordination.
+- Inconsistent data formats.
+- Compensation delays.
+- Limited GIS-based monitoring.
+- Difficulty tracking rehabilitation and resettlement.
+- Lack of real-time decision-support tools.
+- Limited communication with affected landowners.
+- Difficulty monitoring statutory timelines.
+
+BHU-NEXA must solve these challenges through a centralized, interconnected, secure and scalable digital platform.
+
+Cover the complete land acquisition lifecycle from initial proposal submission to final possession and project closure.
+
+## 3. Mandatory technology stack
+
+### Frontend
+
+- React
+- TypeScript with strict mode
+- Vite
+- Tailwind CSS
+- shadcn/ui
+- Lucide React icons
+- Framer Motion
+- React Router
+- TanStack Query
+- React Hook Form
+- Zod validation
+- Recharts
+- i18next
+
+### Backend
+
+Use Supabase as the primary backend.
+
+- Supabase PostgreSQL
+- Supabase Authentication
+- Supabase Storage
+- Supabase Realtime
+- Supabase Edge Functions
+- PostgreSQL RPC functions
+- Row Level Security
+- PostGIS spatial extension
+- Scheduled database jobs where supported
+
+Do not replace Supabase with Firebase, MongoDB, localStorage or a mock backend.
+
+Use Google AI Studio's server runtime or Supabase Edge Functions for secure AI and external API operations.
+
+### Artificial intelligence
+
+- Google Gemini API
+- Official Google GenAI SDK
+- Multimodal document understanding
+- Structured JSON responses
+- Context-aware AI assistance
+- Configurable Gemini model selection
+- Secure server-side API execution
+
+### GIS technologies
+
+- MapLibre GL JS or Leaflet
+- PostGIS
+- GeoJSON
+- Turf.js
+- OpenStreetMap-compatible map provider
+- Optional GeoServer and QGIS interoperability
+- Spatial queries and boundary validation
+
+### Additional technologies
+
+- IndexedDB
+- Progressive Web Application
+- PDF generation
+- CSV and XLSX export
+- QR-code generation
+- Web Workers where beneficial
+
+Use compatible and maintained dependencies.
+
+## 4. Design philosophy and visual identity
+
+Create an exceptional government enterprise SaaS interface inspired by the quality of modern GIS command centres, professional government monitoring portals and premium enterprise analytics products.
+
+The website must look professionally designed, not like a generic AI-generated template.
+
+### Brand system
+
+- Brand Name: BHU-NEXA
+- Primary Navy: #071C35
+- Secondary Blue: #123B65
+- Accent Emerald: #059669
+- Saffron Accent: #F59E0B
+- Light Background: #F5F7FA
+- Dark Background: #07111F
+- Typography: Inter, Manrope and suitable Indian-language fonts.
+
+Use the Indian tricolour subtly where appropriate.
+
+Create an original BHU-NEXA logo combining land parcels, interconnected infrastructure and digital governance.
+
+Do not use official government emblems or claim government authorization without permission.
+
+### UI requirements
+
+- Modern Bento-grid dashboards.
+- Professional data visualizations.
+- GIS-first interface.
+- Collapsible sidebar.
+- Command palette with Ctrl/Cmd + K.
+- Dynamic breadcrumbs.
+- Global search.
+- Notification centre.
+- User profile menu.
+- Light and dark modes.
+- Skeleton loading states.
+- Informative empty states.
+- Accessible error messages.
+- Smooth page transitions.
+- Responsive data tables.
+- Mobile bottom navigation where appropriate.
+- Consistent typography and spacing.
+- Accessible colour contrast.
+- Keyboard navigation.
+- Desktop, tablet and mobile responsiveness.
+
+Avoid excessive gradients, oversized text, decorative animations, repetitive cards and unnecessary glassmorphism.
+
+Prioritize usability, data density and government-grade professionalism.
+
+## 5. Public landing website
+
+Build a complete public-facing website.
+
+Required sections:
+
+1. Premium navigation header.
+2. BHU-NEXA hero section.
+3. Interactive GIS-inspired visual experience.
+4. Platform introduction.
+5. Land acquisition challenges.
+6. Proposed solution.
+7. National monitoring dashboard preview.
+8. Complete land acquisition workflow.
+9. AI-powered capabilities.
+10. GIS and geospatial technologies.
+11. Stakeholder ecosystem.
+12. Security and transparency.
+13. Benefits for citizens and authorities.
+14. Frequently asked questions.
+15. About the project.
+16. Contact and support.
+17. Professional footer.
+
+Include clear calls to action:
+
+- Access Government Portal
+- Track Land Acquisition
+- Explore Public Dashboard
+- View Project Information
+
+All public statistics must come from approved, aggregated database views.
+
+Label synthetic statistics as demonstration data.
+
+## 6. Authentication and identity management
+
+Implement complete Supabase Authentication.
+
+Features:
+
+- Email and password login.
+- Email verification.
+- Google OAuth.
+- Forgot password.
+- Reset password.
+- Session management.
+- Secure logout.
+- Profile management.
+- Account invitation.
+- Government officer verification workflow.
+- Optional multi-factor authentication.
+- Account activation and suspension.
+- Protected routes.
+- Role-based navigation.
+
+Government officers must not be allowed to select privileged roles during public registration.
+
+Privileged roles must be assigned by authorized administrators through secure server-side operations.
+
+## 7. Stakeholder roles and permissions
+
+Implement role-based and jurisdiction-based access control.
+
+### National Super Admin
+
+- Manage platform configuration.
+- Manage states and union territories.
+- Manage government organizations.
+- Approve administrative accounts.
+- Manage permissions.
+- Monitor system health.
+- Review audit logs.
+- Configure national reporting standards.
+- Manage integration settings.
+
+### Central Ministry Officer
+
+- Monitor national acquisition progress.
+- Review assigned infrastructure projects.
+- Compare states and districts.
+- Monitor project delays.
+- Review executive reports.
+- Access authorized GIS layers.
+- Track compensation and R&R progress.
+
+### State Government Admin
+
+- Manage state-level projects.
+- Manage district authorities.
+- Review proposals within jurisdiction.
+- Monitor acquisition performance.
+- Track state-wide compensation.
+- Review district-level reports.
+- Escalate delayed cases.
+
+### District Collector / Land Acquisition Authority
+
+- Verify project proposals.
+- Manage land acquisition cases.
+- Review parcel records.
+- Manage notifications.
+- Record approvals.
+- Manage awards.
+- Coordinate compensation.
+- Approve possession records where authorized.
+- Monitor statutory timelines.
+
+### Land Requiring Body / Project Implementing Agency
+
+- Create project proposals.
+- Define infrastructure requirements.
+- Submit land requirements.
+- Upload supporting documents.
+- Submit project boundary information.
+- Track approval progress.
+- Respond to clarification requests.
+- Monitor acquisition milestones.
+
+### Field Verification Officer
+
+- View assigned field inspections.
+- Collect GPS coordinates.
+- Capture photographs.
+- Record parcel verification.
+- Submit survey reports.
+- Record field observations.
+- Capture geo-tagged evidence.
+- Work offline and synchronize later.
+
+### Finance Officer
+
+- Review approved compensation calculations.
+- Verify beneficiaries.
+- Manage disbursement records.
+- Monitor pending payments.
+- Import authorized payment confirmations.
+- Generate reconciliation reports.
+
+### Rehabilitation Officer
+
+- Register affected families.
+- Track displaced families.
+- Manage rehabilitation plans.
+- Assign rehabilitation benefits.
+- Record resettlement progress.
+- Manage related grievances.
+
+### Landowner / Citizen
+
+- View personally associated acquisition cases.
+- Track land parcel status.
+- View authorized notices.
+- Submit supporting documents.
+- Track compensation status.
+- Submit objections and grievances.
+- View R&R eligibility and status.
+- Receive relevant notifications.
+
+### Auditor
+
+- Read-only access within assigned scope.
+- View authorized workflow history.
+- Review financial and document audit records.
+- Generate audit reports.
+- No permission to modify acquisition records.
+
+## 8. National command centre dashboard
+
+Build a world-class national monitoring dashboard.
+
+Display database-driven KPI cards:
+
+- Total projects.
+- Active projects.
+- Completed projects.
+- Land proposed.
+- Area notified.
+- Area acquired.
+- Area under possession.
+- Pending acquisition area.
+- Notifications issued.
+- Awards declared.
+- Compensation assessed.
+- Compensation disbursed.
+- Pending compensation.
+- Affected families.
+- Displaced families.
+- Rehabilitation completion.
+- Delayed projects.
+- Timeline adherence.
+
+### Analytics
+
+- State-wise acquisition comparison.
+- District-wise performance.
+- Ministry-wise project distribution.
+- Project category analysis.
+- Monthly acquisition trends.
+- Compensation disbursement trends.
+- Project completion funnel.
+- Approval turnaround time.
+- Delay distribution.
+- R&R progress comparison.
+- National GIS choropleth map.
+- Upcoming statutory deadlines.
+
+Support filtering by:
+
+- State and district.
+- Ministry.
+- Project category.
+- Financial year.
+- Project status.
+- Date range.
+- Acquisition stage.
+
+All metrics must be calculated from actual database records and respect the user's access scope.
+
+Clearly define each metric and its measurement unit.
+
+## 9. Complete land acquisition lifecycle
+
+Build a configurable workflow engine.
+
+The illustrative lifecycle must cover:
+
+Draft Proposal → Submission → Digital Scrutiny → Clarification → Field Survey → Approval → Notifications → Objections and Hearings → Land Valuation → Award Declaration → Compensation → Rehabilitation and Resettlement → Possession → Project Closure.
+
+Allow authorized workflow administrators to configure applicable stages, dependencies, review authorities and deadlines according to the relevant acquisition law and project type.
+
+Do not assume that every acquisition case follows one identical legal procedure.
+
+Each stage must support:
+
+- Assigned responsible officer.
+- Start and completion date.
+- Deadline.
+- Current status.
+- Supporting documents.
+- Comments.
+- Approval history.
+- Rejection reasons.
+- Clarification requests.
+- Audit history.
+- Automated notifications.
+- Escalation rules.
+
+Implement:
+
+- Workflow templates.
+- Dynamic approval routing.
+- Multi-level approvals.
+- Reassignment.
+- Reopening authorized stages.
+- Stage dependencies.
+- Parallel tasks where applicable.
+- Versioned workflow definitions.
+- Transaction-safe stage transitions.
+
+Prevent unauthorized stage skipping.
+
+Do not allow AI to autonomously approve acquisition, compensation, possession or legal decisions.
+
+## 10. Project management module
+
+Create complete project CRUD functionality.
+
+Project fields should include:
+
+- Project ID.
+- Project name.
+- Project category.
+- Ministry.
+- Implementing agency.
+- State.
+- District.
+- Taluka or applicable administrative subdivision.
+- Village.
+- Project description.
+- Proposed land area.
+- Estimated acquisition cost.
+- Total project budget.
+- Start date.
+- Target completion date.
+- Responsible officer.
+- Project status.
+- Priority.
+- Risk category.
+- GIS project boundary.
+
+Project categories:
+
+- Highways.
+- Railways.
+- Industrial corridors.
+- Irrigation.
+- Urban development.
+- Renewable energy.
+- Public infrastructure.
+- Other strategic infrastructure.
+
+Create project details pages with:
+
+- Overview.
+- Workflow timeline.
+- Land parcels.
+- Stakeholders.
+- Documents.
+- Notifications.
+- Awards.
+- Compensation.
+- R&R.
+- Field inspections.
+- GIS maps.
+- Grievances.
+- AI risk analysis.
+- Audit history.
+
+## 11. Advanced GIS command centre
+
+Build a dedicated full-screen GIS workspace.
+
+### Mapping features
+
+- Interactive map of India.
+- State and district boundaries from authorized datasets.
+- Project boundaries.
+- Individual land parcels.
+- Satellite imagery integration where licensed.
+- Multiple basemap options.
+- Layer management.
+- Zoom and pan.
+- Map search.
+- Current-location detection with permission.
+- Drawing tools.
+- Polygon editing.
+- Distance measurement.
+- Area measurement.
+- Parcel selection.
+- Map legends.
+- Spatial filtering.
+- Project boundary overlays.
+- Map screenshots and export.
+
+### GIS intelligence
+
+- Land parcel overlap detection.
+- Duplicate geometry detection.
+- Invalid polygon detection.
+- Land parcel area calculation.
+- Boundary intersection analysis.
+- Proximity analysis.
+- Spatial search.
+- Infrastructure corridor visualization.
+- Parcel acquisition status heatmaps.
+
+Use PostGIS for authoritative spatial calculations.
+
+Use appropriate coordinate systems and geographical area calculations rather than treating latitude and longitude as planar metre coordinates.
+
+Support GeoJSON, KML and CSV coordinate imports with validation.
+
+Never represent synthetic cadastral boundaries as official land records.
+
+## 12. Land parcel management
+
+Each land parcel must have:
+
+- Unique parcel identifier.
+- Project association.
+- State, district and village.
+- Survey number.
+- Subdivision number.
+- Recorded area.
+- Proposed acquisition area.
+- Verified spatial area.
+- Land classification.
+- Ownership information.
+- Ownership shares.
+- Acquisition status.
+- Compensation status.
+- Possession status.
+- GIS geometry.
+- Supporting records.
+- Verification history.
+
+Build parcel search, filters, pagination, bulk import, exports, parcel detail views and version history.
+
+Support multiple owners and ownership claims per parcel.
+
+Detect potential duplicate parcels for human verification.
+
+Do not automatically determine legal ownership through AI.
+
+## 13. Notifications, objections and awards
+
+Create separate modules for:
+
+### Acquisition notices
+
+- Draft notices.
+- Review and approval.
+- Publication records.
+- Reference numbers.
+- Issue dates.
+- Applicable deadlines.
+- Associated parcels.
+- Supporting files.
+- Delivery status.
+
+### Objections and hearings
+
+- Citizen objections.
+- Supporting evidence.
+- Hearing scheduling.
+- Officer assignments.
+- Hearing records.
+- Decisions.
+- Status tracking.
+- Communication history.
+
+### Award management
+
+- Draft awards.
+- Award reference number.
+- Associated parcels and beneficiaries.
+- Land valuation components.
+- Approved amount.
+- Review history.
+- Approval status.
+- Supporting documents.
+
+Implement customizable document templates without representing automatically generated documents as legally approved notices or awards.
+
+## 14. Compensation management system
+
+Create a comprehensive compensation module.
+
+Include:
+
+- Land valuation records.
+- Market value inputs.
+- Configurable compensation components.
+- Applicable multiplier settings.
+- Solatium or additional components where applicable.
+- Awarded amount.
+- Beneficiary allocation.
+- Amount disbursed.
+- Outstanding amount.
+- Payment status.
+- Payment reference.
+- Payment date.
+- Approval history.
+- Reconciliation status.
+
+Create an interactive compensation estimation calculator.
+
+Compensation calculation rules must be configurable and versioned by authorized officers.
+
+Display the applicable rule version and calculation breakdown.
+
+All AI-generated estimates must be clearly labelled non-binding.
+
+Use transaction-safe financial records, precise numeric data types and beneficiary ownership share validation.
+
+Do not process actual bank transfers without an authorized and configured financial integration.
+
+## 15. Rehabilitation and resettlement
+
+Build a complete R&R management system.
+
+Features:
+
+- Affected family registration.
+- Displaced family registration.
+- Eligibility assessment.
+- Rehabilitation plans.
+- Resettlement location records.
+- Housing assistance records.
+- Livelihood assistance.
+- Employment support records.
+- Benefit allocation.
+- Rehabilitation milestones.
+- Pending assistance tracking.
+- Field verification.
+- Grievance management.
+- Completion monitoring.
+
+Generate district-wise and state-wise R&R reports.
+
+Protect all personally identifiable information.
+
+Never use AI to autonomously deny rehabilitation benefits or determine legal eligibility.
+
+## 16. BHU-NEXA AI Intelligence Engine
+
+Create a dedicated AI module named **NEXA Intelligence**.
+
+Integrate Google Gemini through authenticated server-side endpoints.
+
+### AI Assistant
+
+Create a context-aware conversational assistant that helps authorized users:
+
+- Understand project progress.
+- Search authorized records.
+- Summarize documents.
+- Explain workflow stages.
+- Identify incomplete submissions.
+- Generate draft reports.
+- Understand dashboard statistics.
+- Identify pending approvals.
+- Review outstanding compensation.
+- Analyze project delays.
+
+Support English, Hindi and Gujarati.
+
+All responses based on project records should include relevant record references.
+
+### AI document intelligence
+
+Allow authorized upload and analysis of:
+
+- Project proposals.
+- Survey reports.
+- Land ownership records.
+- Notifications.
+- Award documents.
+- Compensation documents.
+- Rehabilitation records.
+- Supporting legal documents.
+
+Extract relevant structured information, document type, reference number, dates, survey numbers, amounts and potentially missing fields.
+
+Extracted values must be reviewed by authorized users before updating authoritative records.
+
+Use data minimization and redact sensitive information before sending documents to external AI services where possible.
+
+### AI risk intelligence
+
+Analyze:
+
+- Pending approvals.
+- Missed milestones.
+- Historical processing duration.
+- Document completeness.
+- Compensation delays.
+- Field verification delays.
+- Rehabilitation backlog.
+- GIS inconsistencies.
+
+Generate:
+
+- Risk score.
+- Risk category.
+- Risk factors.
+- Evidence references.
+- Recommended actions.
+- Confidence or uncertainty indicators.
+- Last analysis timestamp.
+
+Calculate measurable risk indicators using transparent database-driven rules.
+
+Use Gemini to explain and summarize the indicators rather than inventing statistical predictions.
+
+### Predictive analytics
+
+Develop a configurable forecasting module for:
+
+- Estimated acquisition completion.
+- Potential workflow delays.
+- Expected compensation backlog.
+- Projects requiring attention.
+- Workload trends.
+
+Use real historical data when sufficient data is available.
+
+When historical data is insufficient, display an explicit insufficient-data state instead of fabricated predictions.
+
+### AI-assisted reporting
+
+Generate:
+
+- Executive summaries.
+- District progress reports.
+- State progress reports.
+- Project risk summaries.
+- Compensation summaries.
+- R&R progress reports.
+- Weekly and monthly monitoring reports.
+
+All generated reports must remain editable and require authorized review before official publication.
+
+### AI security
+
+- Never expose Gemini API keys in the browser.
+- Validate every AI request.
+- Apply authentication and authorization.
+- Rate-limit requests.
+- Validate structured model responses.
+- Treat uploaded documents as untrusted content.
+- Prevent prompt injection from document text.
+- Do not allow unrestricted AI-generated SQL execution.
+- Do not grant AI direct authority to modify legal or financial records.
+- Maintain AI usage logs without storing unnecessary sensitive content.
+
+## 17. Secure document management system
+
+Build a centralized document repository using private Supabase Storage buckets.
+
+Document categories:
+
+- Project proposals.
+- Government approvals.
+- Cadastral maps.
+- Survey records.
+- Legal notices.
+- Awards.
+- Compensation records.
+- Field inspection evidence.
+- R&R documents.
+- Project completion certificates.
+
+Features:
+
+- Drag-and-drop upload.
+- File preview.
+- Metadata management.
+- Document versioning.
+- Document search.
+- Download authorization.
+- Short-lived signed URLs.
+- File integrity checks.
+- Document approval.
+- Access history.
+- Document retention settings.
+- File type and size validation.
+- QR-based document verification for approved public documents only.
+
+Store document metadata in PostgreSQL.
+
+Restrict sensitive document access through Supabase Storage policies.
+
+## 18. Field officer mobile portal
+
+Build a mobile-first Progressive Web Application.
+
+Features:
+
+- Assigned field tasks.
+- Offline inspection forms.
+- GPS coordinate capture.
+- Geo-tagged photographs.
+- Parcel verification.
+- Field survey checklists.
+- Evidence uploads.
+- Inspection submission.
+- Draft saving.
+- Offline synchronization queue.
+- Synchronization status.
+- Conflict detection.
+- Retry failed submissions.
+- Offline/online indicator.
+
+Use IndexedDB only for controlled offline storage, not as the primary backend.
+
+Implement idempotent synchronization so repeated submissions do not create duplicate records.
+
+Avoid caching unnecessary sensitive citizen data on shared devices.
+
+## 19. Citizen and landowner portal
+
+Create a simple, accessible citizen interface.
+
+Features:
+
+- Personal acquisition dashboard.
+- Associated parcel information.
+- Public notice search.
+- Compensation progress.
+- Document submission.
+- Objection submission.
+- Hearing information.
+- R&R status.
+- Grievance registration.
+- Notification inbox.
+- Help centre.
+- Multilingual support.
+
+Citizens must only access private records associated with their verified account.
+
+Public tracking must not reveal confidential owner details, bank information or private documents.
+
+## 20. Grievance management
+
+Build a ticket-based grievance system.
+
+Categories:
+
+- Ownership dispute.
+- Compensation delay.
+- Incorrect land records.
+- Survey concerns.
+- Document correction.
+- Rehabilitation concerns.
+- Notification issues.
+- Other complaints.
+
+Each grievance must support:
+
+- Unique reference number.
+- Description.
+- Associated project and parcel.
+- Attachments.
+- Priority.
+- Assigned officer.
+- Status.
+- Resolution deadline.
+- Comments.
+- Escalation.
+- Resolution history.
+
+Statuses:
+
+Open, Assigned, Under Review, Awaiting Information, Resolved, Reopened and Closed.
+
+## 21. Notification and alert engine
+
+Implement event-driven and scheduled notifications.
+
+Trigger notifications for:
+
+- Proposal submission.
+- Approval and rejection.
+- Clarification requests.
+- Pending assignments.
+- Upcoming deadlines.
+- Missed milestones.
+- Notification publication.
+- Award declaration.
+- Compensation status changes.
+- R&R updates.
+- Grievance responses.
+- Field assignments.
+- Document verification.
+
+Support in-app notifications and optional configured email, SMS and push integrations.
+
+Include notification preferences, unread counts, read status, retry handling and delivery logs.
+
+## 22. MIS reporting system
+
+Create an advanced Management Information System.
+
+Reports must include:
+
+- National acquisition report.
+- State acquisition report.
+- District performance report.
+- Ministry-wise report.
+- Project progress report.
+- Land parcel report.
+- Compensation report.
+- Pending payment report.
+- Awards report.
+- Notifications report.
+- Possession report.
+- Rehabilitation report.
+- Affected families report.
+- Delayed project report.
+- Statutory timeline report.
+- Grievance report.
+- Audit report.
+
+Provide configurable date ranges, filters, column selection, grouping and sorting.
+
+Support PDF, CSV, Excel and print-ready reports.
+
+Each report must display generation time, applied filters, measurement units, data source and authorized jurisdiction.
+
+## 23. Standardized national master data
+
+Create standardized master data tables for:
+
+- States and union territories.
+- Districts.
+- Administrative subdivisions.
+- Villages.
+- Ministries.
+- Government departments.
+- Implementing agencies.
+- Project categories.
+- Land classifications.
+- Document types.
+- Acquisition stages.
+- Workflow templates.
+- Compensation rule versions.
+- Financial years.
+- Measurement units.
+- Grievance categories.
+
+Use authorized datasets where available.
+
+Allow administrator-managed imports and corrections.
+
+Ensure master data supports future boundary, policy and legislative changes without corrupting historical records.
+
+## 24. Supabase database architecture
+
+Generate a complete relational PostgreSQL database schema.
+
+Include at minimum the following tables:
+
+### Identity and governance
+
+- profiles
+- roles
+- permissions
+- role_permissions
+- user_roles
+- user_jurisdictions
+- organizations
+- organization_members
+- account_invitations
+
+### Geographic master data
+
+- states
+- districts
+- subdivisions
+- villages
+
+### Project management
+
+- projects
+- project_members
+- project_categories
+- project_proposals
+- project_milestones
+- project_boundaries
+- project_status_history
+
+### Workflow
+
+- workflow_templates
+- workflow_versions
+- workflow_stages
+- workflow_transitions
+- workflow_instances
+- workflow_tasks
+- approval_requests
+- approval_history
+- clarification_requests
+
+### Land records
+
+- land_parcels
+- landowners
+- parcel_ownership
+- land_records
+- parcel_geometry_versions
+- land_surveys
+- parcel_verifications
+
+### Notices and awards
+
+- acquisition_notices
+- notice_publications
+- objections
+- hearings
+- awards
+- award_beneficiaries
+
+### Compensation
+
+- compensation_rules
+- compensation_rule_versions
+- compensation_assessments
+- compensation_components
+- compensation_beneficiaries
+- disbursements
+- payment_reconciliations
+
+### Rehabilitation and possession
+
+- affected_families
+- displaced_families
+- rehabilitation_plans
+- rehabilitation_benefits
+- rehabilitation_milestones
+- possession_records
+- project_closures
+
+### Documents and field inspections
+
+- documents
+- document_versions
+- document_access_logs
+- field_assignments
+- field_inspections
+- field_evidence
+- sync_operations
+
+### Communication and intelligence
+
+- grievances
+- grievance_comments
+- notifications
+- notification_preferences
+- notification_delivery_logs
+- ai_conversations
+- ai_analysis_results
+- ai_risk_assessments
+- ai_usage_logs
+
+### Administration
+
+- audit_logs
+- integration_configs
+- integration_sync_logs
+- report_templates
+- generated_reports
+- system_settings
+- feature_flags
+
+Define complete:
+
+- Primary keys.
+- Foreign keys.
+- Unique constraints.
+- Check constraints.
+- Indexes.
+- Spatial indexes.
+- Referential integrity.
+- Created and updated timestamps.
+- Record version fields.
+- Appropriate archival and retention fields.
+
+Use UUIDs for primary keys where appropriate.
+
+Use PostgreSQL numeric types for financial calculations.
+
+Create PostGIS geometry columns and GiST indexes for spatial records.
+
+Do not duplicate derived statistics unnecessarily.
+
+Generate reusable database views, aggregate views, RPC functions and triggers.
+
+Ensure views and RPC functions enforce the appropriate user access scope.
+
+## 25. Supabase security architecture
+
+Implement Row Level Security on all application tables exposed through the API.
+
+Create policies based on:
+
+- Authenticated user identity.
+- Assigned role.
+- Organization membership.
+- Geographic jurisdiction.
+- Project membership.
+- Record ownership.
+- Explicit permissions.
+
+Mandatory security requirements:
+
+- Deny access by default.
+- Prevent cross-state unauthorized access.
+- Prevent unauthorized district-level access.
+- Prevent user-controlled privilege escalation.
+- Prevent unauthorized citizen record access.
+- Secure administrative operations.
+- Secure file uploads and downloads.
+- Protect financial and ownership data.
+- Validate all server requests.
+- Use least-privilege access.
+- Protect against XSS and injection attacks.
+- Restrict CORS appropriately.
+- Implement rate limiting.
+- Maintain append-only audit history for critical actions.
+- Prevent mass assignment of privileged fields.
+
+Do not use permissive RLS policies such as unrestricted access for all authenticated users.
+
+Never expose Supabase secret or service-role keys in frontend code.
+
+Implement secure database functions with explicit authorization checks and controlled search paths.
+
+## 26. Government API integration layer
+
+Design modular adapters for potential integrations with:
+
+- State land record systems.
+- Cadastral map services.
+- Government GIS platforms.
+- Financial systems.
+- Infrastructure monitoring portals.
+- Land record modernization systems.
+- Government notification services.
+- Authorized document verification services.
+
+Implement:
+
+- Adapter interfaces.
+- Authentication configuration.
+- Request validation.
+- Retry logic.
+- Rate-limit handling.
+- Synchronization logs.
+- Data mapping.
+- Duplicate detection.
+- Idempotency.
+- Integration health monitoring.
+
+Do not invent government API endpoints or claim access to unavailable government systems.
+
+Where official credentials or API specifications are unavailable, implement a clearly labelled sandbox adapter with synthetic data.
+
+Provide configuration screens for authorized production integration later.
+
+## 27. Application routes
+
+Create every page and connect it to the correct data source.
+
+Public routes:
+
+- /
+- /about
+- /features
+- /public-dashboard
+- /public-map
+- /track
+- /notices
+- /contact
+- /help
+- /privacy
+- /terms
+
+Authentication routes:
+
+- /auth/login
+- /auth/register
+- /auth/forgot-password
+- /auth/reset-password
+- /auth/callback
+
+Protected application routes:
+
+- /app/dashboard
+- /app/projects
+- /app/projects/new
+- /app/projects/:id
+- /app/proposals
+- /app/workflows
+- /app/approvals
+- /app/parcels
+- /app/parcels/:id
+- /app/gis
+- /app/landowners
+- /app/surveys
+- /app/field
+- /app/field/assignments
+- /app/field/inspections
+- /app/notices
+- /app/objections
+- /app/hearings
+- /app/awards
+- /app/compensation
+- /app/payments
+- /app/rehabilitation
+- /app/possession
+- /app/documents
+- /app/grievances
+- /app/notifications
+- /app/analytics
+- /app/reports
+- /app/ai
+- /app/risk-intelligence
+- /app/settings
+- /app/profile
+
+Citizen routes:
+
+- /citizen/dashboard
+- /citizen/parcels
+- /citizen/compensation
+- /citizen/documents
+- /citizen/objections
+- /citizen/rehabilitation
+- /citizen/grievances
+
+Administration routes:
+
+- /admin/dashboard
+- /admin/users
+- /admin/roles
+- /admin/permissions
+- /admin/organizations
+- /admin/master-data
+- /admin/workflows
+- /admin/integrations
+- /admin/audit
+- /admin/system-health
+- /admin/settings
+
+Include unauthorized, not-found and recoverable error pages.
+
+## 28. Professional project structure
+
+Organize the project using a maintainable feature-based architecture.
+
+    bhu-nexa/
+    ├── public/
+    ├── src/
+    │   ├── app/
+    │   ├── assets/
+    │   ├── components/
+    │   │   ├── ui/
+    │   │   ├── charts/
+    │   │   ├── maps/
+    │   │   ├── forms/
+    │   │   └── shared/
+    │   ├── features/
+    │   │   ├── auth/
+    │   │   ├── projects/
+    │   │   ├── workflows/
+    │   │   ├── gis/
+    │   │   ├── parcels/
+    │   │   ├── compensation/
+    │   │   ├── rehabilitation/
+    │   │   ├── documents/
+    │   │   ├── citizen/
+    │   │   └── ai/
+    │   ├── layouts/
+    │   ├── pages/
+    │   ├── hooks/
+    │   ├── services/
+    │   ├── lib/
+    │   ├── types/
+    │   ├── utils/
+    │   ├── validations/
+    │   ├── i18n/
+    │   └── styles/
+    ├── server/
+    ├── supabase/
+    │   ├── migrations/
+    │   ├── functions/
+    │   ├── tests/
+    │   ├── seed.sql
+    │   └── config.toml
+    ├── tests/
+    ├── docs/
+    ├── .env.example
+    ├── README.md
+    ├── package.json
+    └── vite.config.ts
+
+Keep business logic separate from presentation components.
+
+Avoid placing the entire application inside App.tsx.
+
+Generate typed Supabase database interfaces and reusable service layers.
+
+## 29. Environment variables
+
+Use the following environment configuration.
+
+Frontend public variables:
+
+    VITE_SUPABASE_URL=
+    VITE_SUPABASE_PUBLISHABLE_KEY=
+
+Server-side secrets:
+
+    GEMINI_API_KEY=
+    GEMINI_MODEL=
+    SUPABASE_SECRET_KEY=
+    EMAIL_API_KEY=
+    SMS_API_KEY=
+
+Only configure server secrets that are actually necessary.
+
+Support a legacy Supabase anon key if required by the configured project.
+
+Do not hardcode real credentials.
+
+Create .env.example, update .gitignore and implement configuration validation.
+
+When credentials are missing, display a clear setup screen rather than silently switching to a fake backend.
+
+## 30. Database migrations
+
+Generate versioned SQL migrations covering:
+
+1. Database extensions.
+2. Master data.
+3. Organizations and users.
+4. Roles and permissions.
+5. Projects.
+6. Workflow management.
+7. Land parcels and PostGIS.
+8. Ownership records.
+9. Notices and awards.
+10. Compensation.
+11. Rehabilitation and possession.
+12. Documents and Storage.
+13. Notifications.
+14. AI analysis records.
+15. Audit logs.
+16. RLS policies.
+17. Database views and functions.
+18. Performance indexes.
+
+Migrations must execute in dependency order without missing table, missing column or foreign key errors.
+
+For existing databases, prefer additive migrations that preserve existing data.
+
+Never automatically drop production tables.
+
+Generate separate seed scripts for demonstration environments.
+
+## 31. Demonstration data
+
+Create a clearly labelled synthetic SIH demonstration environment containing:
+
+- 8 or more infrastructure projects.
+- 100 synthetic land parcels.
+- 50 synthetic landowners.
+- 20 synthetic affected families.
+- Multiple district and state records.
+- Multiple acquisition stages.
+- Compensation assessments.
+- Disbursement records.
+- Sample notices and awards.
+- Field inspections.
+- Grievances.
+- GIS boundaries.
+- Notifications.
+- Delayed project examples.
+- Rehabilitation records.
+
+Ensure all seeded records are internally consistent.
+
+Use synthetic identities and fictional parcel references.
+
+Do not use real Aadhaar numbers, bank details or identifiable citizen information.
+
+Provide a safe demo account provisioning script.
+
+Keep demo data isolated from production data.
+
+## 32. Performance and scalability
+
+Design the platform to accommodate nationwide usage.
+
+Implement:
+
+- Route-level code splitting.
+- Lazy loading.
+- Server-side pagination.
+- Database query optimization.
+- Geographic filtering.
+- Debounced searches.
+- Query caching.
+- Selective realtime subscriptions.
+- Virtualized large tables.
+- Optimized GIS layer loading.
+- Geospatial simplification for map rendering.
+- Background report processing where necessary.
+- Appropriate indexes.
+- Database backup and restoration guidance.
+- Error monitoring.
+- Health checks.
+
+Do not load all national parcel records into the browser simultaneously.
+
+## 33. Accessibility and multilingual support
+
+Support:
+
+- English.
+- Hindi.
+- Gujarati.
+
+Use translation files and avoid hardcoded interface text.
+
+Provide a language selector accessible from public and authenticated layouts.
+
+Design the architecture to support additional Indian languages.
+
+Follow applicable WCAG accessibility practices and assess relevant Government of India website and cybersecurity requirements.
+
+Do not claim formal government compliance, certification or production accreditation without independent verification.
+
+## 34. Testing and quality assurance
+
+Generate and execute available tests.
+
+Test:
+
+- Authentication.
+- Role permissions.
+- Jurisdiction restrictions.
+- Project creation.
+- Proposal submission.
+- Approval workflow.
+- Unauthorized stage transitions.
+- Parcel creation.
+- GIS polygon validation.
+- Document upload security.
+- Compensation calculations.
+- Duplicate payment prevention.
+- Grievance workflows.
+- Field synchronization.
+- AI endpoint authorization.
+- RLS policies.
+- Cross-organization access.
+- Responsive layouts.
+- Report exports.
+
+Use Vitest, React Testing Library, Playwright and Supabase database tests where appropriate.
+
+Run:
+
+    npm run lint
+    npm run typecheck
+    npm run test
+    npm run build
+
+Fix actual errors before declaring a module complete.
+
+Report tests that could not be executed.
+
+## 35. Project documentation
+
+Generate professional documentation files:
+
+- README.md
+- docs/PRD.md
+- docs/ARCHITECTURE.md
+- docs/DESIGN.md
+- docs/DATABASE.md
+- docs/API.md
+- docs/SECURITY.md
+- docs/WORKFLOW.md
+- docs/GIS.md
+- docs/AI.md
+- docs/TASKS.md
+- docs/PHASES.md
+- docs/RULES.md
+- docs/MEMORY.md
+- docs/DEPLOYMENT.md
+- docs/TESTING.md
+- docs/USER_GUIDE.md
+- docs/DEMO_GUIDE.md
+- docs/COMPLIANCE_CHECKLIST.md
+
+README.md must include setup instructions, technology stack, architecture, environment configuration, database migration process, AI configuration, demo setup, testing and deployment.
+
+## 36. Implementation phases
+
+### Phase 0 — Foundation
+
+Initialize the application, design system, routing, environment configuration, Supabase client and database architecture.
+
+### Phase 1 — Authentication and governance
+
+Build login, registration, invitations, role permissions, organizations and jurisdiction security.
+
+### Phase 2 — Project and workflow engine
+
+Implement projects, proposals, approvals, milestones and digital scrutiny.
+
+### Phase 3 — GIS and land parcel management
+
+Implement maps, geometry tools, parcel records, spatial validation and landowner management.
+
+### Phase 4 — Legal workflow and finance
+
+Implement notices, objections, hearings, awards, compensation, disbursements and possession.
+
+### Phase 5 — Rehabilitation and citizen services
+
+Implement R&R, citizen dashboard, grievances and public tracking.
+
+### Phase 6 — Documents and field operations
+
+Implement secure documents, field verification and offline synchronization.
+
+### Phase 7 — AI intelligence
+
+Implement Gemini integration, document extraction, conversational assistance, risk analysis and reporting.
+
+### Phase 8 — National analytics and MIS
+
+Implement executive dashboards, district and state comparisons, reports and data exports.
+
+### Phase 9 — Enterprise integration and security
+
+Implement integration adapters, auditing, security hardening, notification scheduling and system monitoring.
+
+### Phase 10 — Final testing and deployment
+
+Complete end-to-end testing, database tests, accessibility review, performance optimization and deployment documentation.
+
+Maintain a task checklist and progress report throughout development.
+
+## 37. Mandatory development rules
+
+- Do not create a frontend-only application.
+- Do not create non-functional buttons.
+- Do not use placeholder dashboard metrics as live data.
+- Do not rely on hardcoded arrays for production functionality.
+- Do not simulate database success.
+- Do not expose private credentials.
+- Do not disable RLS to fix permission issues.
+- Do not assign administrative roles from public registration.
+- Do not use fake government API integrations.
+- Do not remove implemented functionality during redesign.
+- Do not generate empty pages.
+- Do not claim legal compliance without verification.
+- Do not claim deployment or test success without executing the relevant steps.
+- Do not perform autonomous legal or financial decisions with AI.
+- Ensure all forms have validation.
+- Ensure all database operations handle errors.
+- Ensure every module supports appropriate loading and empty states.
+- Ensure all pages follow the same professional design language.
+- Prioritize working, secure and maintainable functionality.
+
+## 38. Final build command
+
+Start building BHU-NEXA immediately inside Google AI Studio.
+
+Do not respond only with a project explanation, architecture diagram or implementation plan.
+
+Create actual application files and a working React preview.
+
+Implement Supabase database migrations, authentication, role-based security, functional pages and persistent data operations.
+
+Generate the SQL files and setup instructions required to connect a real Supabase project.
+
+Build an exceptional professional UI/UX suitable for a national-level Smart India Hackathon demonstration.
+
+Implement modules sequentially, verify each module and preserve previously completed functionality.
+
+If an external dependency, credential or service requires manual configuration, implement everything possible and clearly identify the remaining setup.
+
+Continue until the complete defined application scope is implemented or explicitly identify unfinished requirements.
+
+Final objective:
+
+Deliver BHU-NEXA as a secure, scalable, AI-powered, GIS-enabled, full-stack national land acquisition management platform with end-to-end digital workflows, real-time monitoring, citizen transparency and intelligent decision support.
